@@ -37,6 +37,12 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://hawkinscounseling.org/videos/</loc>
+        <lastmod>2026-12-02</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://hawkinscounseling.org/free-consultation/</loc>
         <lastmod>2026-09-15</lastmod>
         <changefreq>monthly</changefreq>
